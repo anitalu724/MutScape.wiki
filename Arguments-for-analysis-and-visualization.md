@@ -1,4 +1,4 @@
-#### MutScape specific arguments for analysis and visualization
+#### Arguments for analysis and visualization
 <table>
    <tr>
       <td>Argument name(s)</td>
