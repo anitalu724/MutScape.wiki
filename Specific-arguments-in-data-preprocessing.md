@@ -44,9 +44,9 @@
       <td width="250px">Select mutations from one or more genomic positions or specific chromosomal regions</td>
       <td width="200px">
        <ul>
-          <li>-vf  GI [1,3]  : chromosome 1 and 3</li>
-          <li>-vf  GI [2:4]  : chromosome 2-4</li>
-          <li>GI "{1: [*,*], 2 : [1, 300000]}"  : chromosome 1 and position 1-300000 in chromosome 2</li>
+          <li>-vf GI [1,3]  : chromosome 1 and 3 </li>
+          <li>-vf GI [2:4]  : chromosome 2-4 </li>
+          <li>-vf GI "{1: [*,*], 2 : [1, 300000]}"  : chromosome 1 and position 1-300000 in chromosome 2</li>
        </ul></td>
    </tr>
    <tr>
