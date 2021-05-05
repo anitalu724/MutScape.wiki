@@ -1,1 +1,2 @@
+* [Column information of input TSV file](https://github.com/anitalu724/MutScape/wiki/Column-information-of-input-TSV-file)
 * [Table of specific arguments for data preprocessing](https://github.com/anitalu724/MutScape/wiki/Specific-arguments-in-data-preprocessing)
