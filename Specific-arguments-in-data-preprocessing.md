@@ -38,7 +38,7 @@
       <td></td>
    </tr>
    <tr>
-      <td width="70px" rowspan="4">-vf</td>
+      <td width="70px" rowspan="4" class="rotate">-vf</td>
       <td width="100px">GI</td>
       <td width="140px">[]</td>
       <td width="250px">Select mutations from one or more genomic positions or specific chromosomal regions</td>
@@ -111,3 +111,21 @@
       <td> -mf  HY 500  ; exclude samples with >500 mutations</td>
    </tr>
 </table>
+
+
+
+
+.rotate {
+  /* FF3.5+ */
+  -moz-transform: rotate(-90.0deg);
+  /* Opera 10.5 */
+  -o-transform: rotate(-90.0deg);
+  /* Saf3.1+, Chrome */
+  -webkit-transform: rotate(-90.0deg);
+  /* IE6,IE7 */
+  filter: progid: DXImageTransform.Microsoft.BasicImage(rotation=0.083);
+  /* IE8 */
+  -ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=0.083)";
+  /* Standard */
+  transform: rotate(-90.0deg);
+}
