@@ -47,22 +47,22 @@
           <li>-vf  GI [1,3]  : chromosome 1 and 3</li>
           <li>-vf  GI [2:4]  : chromosome 2-4</li>
           <li>GI "{1: [*,*], 2 : [1, 300000]}"  : chromosome 1 and position 1-300000 in chromosome 2</li>
-      
-      </ul></td>
+      </ul>
+</td>
    </tr>
    <tr>
       <td>CI</td>
       <td>[]</td>
       <td>Sift valid mutations based on the information from the VCF file
       <ul>
-      <li>DP_N : Coverage of the normal</li>
-      <li>DP_T : Coverage of the tumor</li>
-      <li>AD_N : Number of reads supporting the alternative allele in the normal</li>
-      <li>AD_T : Number of reads supporting the alternative allele in the tumor</li>
-      <li>AF_N : Fraction of variant supporting reads in the normal</li>
-      <li>AF_T : Fraction of variant supporting reads in the tumor</li>
-      <li>NLOD : Normal LOD score</li>
-      <li>TLOD : Tumor LOD score</li>
+       <li>DP_N : Coverage of the normal</li>
+       <li>DP_T : Coverage of the tumor</li>
+       <li>AD_N : Number of reads supporting the alternative allele in the normal</li>
+       <li>AD_T : Number of reads supporting the alternative allele in the tumor</li>
+       <li>AF_N : Fraction of variant supporting reads in the normal</li>
+       <li>AF_T : Fraction of variant supporting reads in the tumor</li>
+       <li>NLOD : Normal LOD score</li>
+       <li>TLOD : Tumor LOD score</li>
       </ul>
       </td>
       <td> -vf  CI "15,15,0,6,0,0.05,8,8"  : Sift mutations with the criteria (total depth of reads in normal>15, total depth of reads in tumor>15, mutant allelic depth in normal=0, mutant allelic depth in tumor≧6,  mutant allelic fraction in normal=0, mutant allelic fraction in tumor≧0.05, normal LOD score≧8, tumor LOD score≧8)</td>
