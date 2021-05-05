@@ -1,1 +1,1 @@
-Welcome to the MutScape wiki!
+![](https://i.imgur.com/uuCGMHq.png)
