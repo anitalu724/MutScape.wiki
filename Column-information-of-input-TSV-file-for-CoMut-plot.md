@@ -1,5 +1,5 @@
-#### Column information of input TSV file (for CoMut plot; -cmp command):
-##### Input 1
+# Column information of input TSV file for CoMut plot
+## Input 1
 <table>
    <tr>
       <td>Columns</td>
@@ -57,7 +57,7 @@
    </tr>
 </table>
 
-##### Input 2
+## Input 2
 <table>
    <tr>
       <td>Columns</td>
