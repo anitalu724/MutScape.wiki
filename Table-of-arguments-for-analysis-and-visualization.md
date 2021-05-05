@@ -2,7 +2,7 @@
 <table border=3>
    <tr>
       <td width="350">Argument name(s)</td>
-      <td>Default value</td>
+      <td width="135">Default value</td>
       <td>Descriptions</td>
       <td>Example</td>
    </tr>
@@ -67,7 +67,7 @@
       <td> two steps;  -ms 1 "[2,9,10]"  :  (step 1) estimate optimal number of mutational signatures (2-9) with 10 epoch; -ms 2 "[3]"  : (step 2) Generate plots  according to extracted 3 mutational signatures</td>
    </tr>
    <tr>
-      <td>--hrd_score, -hrd :</td>
+      <td>--hrd_score, -hrd</td>
       <td>[]</td>
       <td>Calculate HRD score for each sample, generate a summary table,  and perform visualization</td>
       <td> -hrd examples/tsv/hrd.tsv grch37  : enter the summarized CNAs of input cohort with information of  genome reference that users employed</td>
