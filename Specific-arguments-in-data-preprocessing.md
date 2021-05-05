@@ -38,21 +38,33 @@
       <td></td>
    </tr>
    <tr>
-      <td width="70px" rowspan="4" class="rotate">-vf</td>
+      <td width="70px" rowspan="4">-vf</td>
       <td width="100px">GI</td>
       <td width="140px">[]</td>
       <td width="250px">Select mutations from one or more genomic positions or specific chromosomal regions</td>
       <td width="200px">
-       <ul>
-          <li>-vf GI [1,3]  : chromosome 1 and 3 </li>
-          <li>-vf GI [2:4]  : chromosome 2-4 </li>
-          <li>-vf GI "{1: [*,*], 2 : [1, 300000]}"  : chromosome 1 and position 1-300000 in chromosome 2</li>
-       </ul></td>
+      <ul>
+          <li>-vf  GI [1,3]  : chromosome 1 and 3</li>
+          <li>-vf  GI [2:4]  : chromosome 2-4</li>
+          <li>GI "{1: [*,*], 2 : [1, 300000]}"  : chromosome 1 and position 1-300000 in chromosome 2</li>
+      
+      </ul></td>
    </tr>
    <tr>
       <td>CI</td>
       <td>[]</td>
-      <td>Sift valid mutations based on the information in the VCF file</td>
+      <td>Sift valid mutations based on the information from the VCF file
+      <ul>
+      <li>DP_N : Coverage of the normal</li>
+      <li>DP_T : Coverage of the tumor</li>
+      <li>AD_N : Number of reads supporting the alternative allele in the normal</li>
+      <li>AD_T : Number of reads supporting the alternative allele in the tumor</li>
+      <li>AF_N : Fraction of variant supporting reads in the normal</li>
+      <li>AF_T : Fraction of variant supporting reads in the tumor</li>
+      <li>NLOD : Normal LOD score</li>
+      <li>TLOD : Tumor LOD score</li>
+      </ul>
+      </td>
       <td> -vf  CI "15,15,0,6,0,0.05,8,8"  : Sift mutations with the criteria (total depth of reads in normal>15, total depth of reads in tumor>15, mutant allelic depth in normal=0, mutant allelic depth in tumor≧6,  mutant allelic fraction in normal=0, mutant allelic fraction in tumor≧0.05, normal LOD score≧8, tumor LOD score≧8)</td>
    </tr>
    <tr>
@@ -111,21 +123,3 @@
       <td> -mf  HY 500  ; exclude samples with >500 mutations</td>
    </tr>
 </table>
-
-
-
-
-.rotate {
-  /* FF3.5+ */
-  -moz-transform: rotate(-90.0deg);
-  /* Opera 10.5 */
-  -o-transform: rotate(-90.0deg);
-  /* Saf3.1+, Chrome */
-  -webkit-transform: rotate(-90.0deg);
-  /* IE6,IE7 */
-  filter: progid: DXImageTransform.Microsoft.BasicImage(rotation=0.083);
-  /* IE8 */
-  -ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=0.083)";
-  /* Standard */
-  transform: rotate(-90.0deg);
-}
