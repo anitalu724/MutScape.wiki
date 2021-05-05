@@ -1,4 +1,3 @@
-# Column information of input TSV file for CoMut plot
 ## Input 1
 <table>
    <tr>
