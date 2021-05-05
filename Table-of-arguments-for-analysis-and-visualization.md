@@ -1,5 +1,5 @@
 #### Arguments for analysis and visualization
-<table>
+<table border=3>
    <tr>
       <td>Argument name(s)</td>
       <td>Default value</td>
