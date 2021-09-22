@@ -35,7 +35,7 @@
       <td colspan="2">--reject_accept, -ra</td>
       <td>NULL</td>
       <td>Remove variants in reject list no matter the result of vcf_filter is pass. Always retain variants in accept list no matter which filter sifts them off.</td>
-      <td></td>
+      <td>-ra reject.vcf accept.vcf : The first parameter should enter the path of reject list, and the second parameter should enter the path of accept list. VCF or TSV format are both supported for the reject and accept list.\</td>
    </tr>
    <tr>
       <td colspan="3">--vcf_filter, -vf</td>
@@ -90,10 +90,8 @@
       <td> -v2m 8</td>
    </tr>
    <tr>
-      <td colspan="2">--maf_filter, -mf</td>
-      <td></td>
-      <td>MAF filtering steps will only be implemented when one or more of the following parameters are given</td>
-      <td></td>
+      <td colspan="3">--maf_filter, -mf</td>
+      <td colspan="2">MAF filtering steps will only be implemented when one or more of the following parameters are given</td>
    </tr>
   <tr>
       <td width="50px" rowspan="5">-mf</td>
