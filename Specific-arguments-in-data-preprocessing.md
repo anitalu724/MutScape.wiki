@@ -34,7 +34,7 @@
    <tr>
       <td colspan="2">--reject_accept, -ra</td>
       <td>NULL</td>
-      <td>VCF filtering will only be implemented when one or more of the following parameters are given</td>
+      <td>Remove variants in reject list no matter the result of vcf_filter is pass. Always retain variants in accept list no matter which filter sifts them off.</td>
       <td></td>
    </tr>
    <tr>
