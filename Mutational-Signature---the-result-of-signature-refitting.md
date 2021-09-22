@@ -1,1 +1,1 @@
-![Signature_refitting](https://github.com/anitalu724/MutScape/blob/main/mutscape/examples/images/Github_1.pdf)
+![](https://github.com/anitalu724/MutScape/blob/main/mutscape/examples/images/Github_1.pdf)
