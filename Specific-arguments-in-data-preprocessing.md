@@ -32,6 +32,12 @@
       <td colspan="5" align="center">Optional arguments</td>
    </tr>
    <tr>
+      <td colspan="2">--reject_accept, -ra</td>
+      <td></td>
+      <td>VCF filtering will only be implemented when one or more of the following parameters are given</td>
+      <td></td>
+   </tr>
+   <tr>
       <td colspan="2">--vcf_filter, -vf</td>
       <td></td>
       <td>VCF filtering will only be implemented when one or more of the following parameters are given</td>
