@@ -1,4 +1,4 @@
-![](https://i.imgur.com/4DGqeAc.png)
+****![](https://i.imgur.com/4DGqeAc.png)
 
 ## Visualization of mutational signature analysis using data from Blokzijl et al. (2016). 
 
