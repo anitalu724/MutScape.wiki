@@ -39,9 +39,7 @@
    </tr>
    <tr>
       <td colspan="3">--vcf_filter, -vf</td>
-      
       <td colspan="2">VCF filtering will only be implemented when one or more of the following parameters are given</td>
-      
    </tr>
    <tr>
       <td width="70px" rowspan="4">-vf</td>
