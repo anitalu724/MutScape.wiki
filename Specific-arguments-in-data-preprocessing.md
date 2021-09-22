@@ -33,15 +33,15 @@
    </tr>
    <tr>
       <td colspan="2">--reject_accept, -ra</td>
-      <td></td>
+      <td>NULL</td>
       <td>VCF filtering will only be implemented when one or more of the following parameters are given</td>
       <td></td>
    </tr>
    <tr>
-      <td colspan="2">--vcf_filter, -vf</td>
-      <td></td>
-      <td>VCF filtering will only be implemented when one or more of the following parameters are given</td>
-      <td></td>
+      <td colspan="3">--vcf_filter, -vf</td>
+      
+      <td colspan="2">VCF filtering will only be implemented when one or more of the following parameters are given</td>
+      
    </tr>
    <tr>
       <td width="70px" rowspan="4">-vf</td>
