@@ -92,7 +92,7 @@
       <td></td>
    </tr>
   <tr>
-      <td width="50px" rowspan="5">-vf</td>
+      <td width="50px" rowspan="5">-mf</td>
       <td width="50px">GI</td>
       <td width="100px">[]</td>
       <td width="250px">Select mutations from one or more genomic positions or specific chromosomal regions</td>
