@@ -33,6 +33,10 @@
       <td>Paths of VarScan2 VCF for each sample </td>
    </tr>
    <tr>
+      <td>Dragen</td>
+      <td>Paths of Dragen VCF for each sample </td>
+   </tr>
+   <tr>
       <td>At Least # CALLS</td>
       <td>Self-defined criteria for further filtering (ex: Given that users enter 2 here, MutScape retains mutations that are identified by at least 2 variant callers) </td>
    </tr>
