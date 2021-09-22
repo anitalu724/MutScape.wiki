@@ -10,12 +10,6 @@
       <td colspan="4" align="center">Required arguments</td>
    </tr>
    <tr>
-      <td>--file, -f</td>
-      <td>NULL</td>
-      <td>The relative path of the input TSV file</td>
-      <td> -f examples/test_data/maf/TCGA_test.maf</td>
-   </tr>
-   <tr>
       <td>--output, -o</td>
       <td>NULL</td>
       <td>The path for storing output files. This path must end with a folder.</td>
@@ -29,6 +23,12 @@
    </tr>
    <tr>
       <td colspan="4" align="center">Optional arguments</td>
+   </tr>
+   <tr>
+      <td>--file, -f</td>
+      <td>NULL</td>
+      <td>The relative path of the input MAF file</td>
+      <td> -f examples/test_data/maf/TCGA_test.maf</td>
    </tr>
    <tr>
       <td>--significantly_mutated_gene, -smg</td>
@@ -64,7 +64,18 @@
       <td>--mutational_signature, -ms</td>
       <td>[]</td>
       <td>Estimate optimal number of sinatures, extract mutational signatures for input cohort, and perform visualization</td>
-      <td> two steps;  -ms 1 "[2,9,10]"  :  (step 1) estimate optimal number of mutational signatures (2-9) with 10 epoch; -ms 2 "[3]"  : (step 2) Generate plots  according to extracted 3 mutational signatures</td>
+      <td>Two types of methods to implement estimation.
+        <ol>
+          <li>Signature refitting</li>
+            <p>-ms 0 "[SBS1, SBS5, SBS40, SBS87]" : The parameter enter a list of COSMIC signatures.</p>
+          <li>NMF
+            <ul>
+              <li>-ms 1 "[2,9,10]"  :  (step 1) Estimate optimal number of mutational signatures (2-9) with 10 epoch; </li>
+              <li>-ms 2 "[3]"  : (step 2) Generate plots  according to extracted 3 mutational signatures</li>
+            </ul>
+          </li>
+        </ol>
+      </td>
    </tr>
    <tr>
       <td>--hrd_score, -hrd</td>
@@ -75,8 +86,14 @@
    <tr>
       <td>--wgd_cin, -wgdcin</td>
       <td>NULL</td>
-      <td>Calculate CIN level for each sample, identify WGD cohort, generate a summary table,  and perform visualization</td>
+      <td>Calculate CIN level for each sample, identify WGD cohort, generate a summary table, and perform visualization</td>
       <td> -wgdcin examples/tsv/hrd.tsv  : enter the summarized CNAs of input cohort </td>
+   </tr>
+   <tr>
+      <td>--hcw_comparison, -hcwc</td>
+      <td>[]</td>
+      <td>Comparison of HRD score, CIN level and WGD for each sample with different timing. The example is the data for a cohort of patients before and after treatment.</td>
+      <td> -hcwc examples/tsv/hcw_comparison.tsv grch37  : enter the summarized CNAs of input cohort with information of  genome reference that users employed</td>
    </tr>
    <tr>
       <td>--oncokb_annotator, -oncokb</td>
