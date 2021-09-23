@@ -1,4 +1,4 @@
-![](https://i.imgur.com/4DGqeAc.png)
+![](https://i.imgur.com/n6D9hvK.png)
 
 ### Visualization of mutational signature analysis using the method of signature refitting. 
 
