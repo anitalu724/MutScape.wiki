@@ -45,6 +45,7 @@
       <td>Self-defined criteria for further filtering (ex: Given that users enter 1 here, MutScape discards mutations that are rejected by at most 1 caller) </td>
    </tr>
 </table>
+🎗️ Users should utilize unfiltered VCFs as inputs when employing the **REJECT** information to filter variants that failed to pass the threshold.
 
 # For MAFs as input
 <table border=3>
